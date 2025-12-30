@@ -1,0 +1,445 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="V. Uday Sai Kiran - Full Stack Developer & Designer. Specializing in modern web technologies, React, JavaScript, Python, and Machine Learning." />
+  <meta name="keywords" content="Full Stack Developer, Web Developer, React Developer, JavaScript, Python, Machine Learning, Portfolio" />
+  <meta name="author" content="V. Uday Sai Kiran" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="V. Uday Sai Kiran - Full Stack Developer" />
+  <meta property="og:description" content="Portfolio showcasing modern web development projects and skills" />
+  
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="V. Uday Sai Kiran - Full Stack Developer" />
+  <meta name="twitter:description" content="Portfolio showcasing modern web development projects and skills" />
+  
+  <title>V. Uday Sai Kiran — Full Stack Developer & Designer</title>
+  
+  <!-- Preload Critical Resources -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <div class="logo-circle"></div>
+        <div class="logo-text">USK</div>
+      </div>
+      <div class="loader-progress">
+        <div class="loader-bar"></div>
+      </div>
+      <p class="loader-text">Loading Portfolio...</p>
+    </div>
+  </div>
+
+
+  <!-- Particle Background -->
+  <canvas id="particles" class="particles-canvas"></canvas>
+  <button class="theme-toggle" aria-label="Toggle theme">◐</button>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <div class="brand">
+        <h1 class="brand-name">Uday Sai Kiran</h1>
+        <p class="muted">Full Stack Engineer • Designer</p>
+      </div>
+      <nav class="nav" id="mainNav">
+        <a href="#skills" class="nav-link" data-nav="skills">Skills</a>
+        <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+        <a href="#certs" class="nav-link" data-nav="certs">Certificates</a>
+        <a href="#contact" class="cta nav-link" data-nav="contact">Contact</a>
+      </nav>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="menu-icon">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-background"></div>
+      <div class="hero-pattern"></div>
+      <div class="container hero-grid">
+        <div class="hero-text fade-in-up">
+            <div class="hero-profile">
+            <div class="profile-wrapper">
+              <div class="profile-glow"></div>
+              <img src="profile.jpg" alt="Photo of V. Uday Sai Kiran" class="profile-pic" loading="eager" decoding="async">
+              <div class="profile-ring"></div>
+              <div class="profile-ring ring-2"></div>
+            </div>
+          </div>
+          <div class="hero-content">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h2 class="hero-title">
+              <span class="accent-text">V. UDAY SAI KIRAN</span>
+            </h2>
+            <div class="hero-subtitle-wrapper">
+              <p class="lead typing-text">Full Stack Developer & Designer</p>
+            </div>
+            <p class="lead-description">I craft exceptional digital experiences through code and design. Specializing in modern web technologies, I transform ideas into beautiful, functional applications.</p>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">
+                <span>View My Work</span>
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            </div>
+            <div class="hero-stats">
+              <div class="stat-item" data-count="4">
+                <span class="stat-number" data-target="4">0</span>
+                <span class="stat-label">Projects</span>
+              </div>
+              <div class="stat-item" data-count="7">
+                <span class="stat-number" data-target="7">0</span>
+                <span class="stat-label">Certificates</span>
+              </div>
+              <div class="stat-item" data-count="8">
+                <span class="stat-number" data-target="8">0</span>
+                <span class="stat-label">Skills</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card fade-in-right">
+          <div class="card-inner">
+            <div class="card-icon">✨</div>
+            <h3>Featured Work</h3>
+            <p>Interactive portfolio showcasing modern web development techniques, animations, and responsive design.</p>
+            <div class="card-tags">
+              <span class="tag">React</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <p class="meta">4 projects • 7 certificates</p>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header fade-in-up">
+          <h3 class="section-title">Programming Skill</h3>
+          <p class="section-subtitle">Technologies and tools I work with</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill skill-card" data-skill="HTML">
+            <div class="skill-icon">🌐</div>
+            <div class="skill-name">HTML</div>
+            <div class="skill-level">
+              <div class="skill-bar" style="width: 95%"></div>
+            </div>
+          </div>
+          <div class="skill skill-card" data-skill="CSS">
+            <div class="skill-icon">🎨</div>
+            <div class="skill-name">CSS — Grid & Flex</div>
+            <div class="skill-level">
+              <div class="skill-bar" style="width: 90%"></div>
+            </div>
+          </div>
+          <div class="skill skill-card" data-skill="Python">
+            <div class="skill-icon">🐍</div>
+            <div class="skill-name">Python Programming</div>
+            <div class="skill-level">
+              <div class="skill-bar" style="width: 85%"></div>
+            </div>
+          </div>
+          <div class="skill skill-card" data-skill="JavaScript">
+            <div class="skill-icon">⚡</div>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-level">
+              <div class="skill-bar" style="width: 88%"></div>
+            </div>
+          </div>
+          <div class="skill skill-card" data-skill="React">
+            <div class="skill-icon">⚛️</div>
+            <div class="skill-name">React</div>
+            <div class="skill-level">
+              <div class="skill-bar" style="width: 82%"></div>
+            </div>
+          </div>
+          <div class="skill skill-card" data-skill="Java">
+            <div class="skill-icon">☕</div>
+            <div class="skill-name">Java Programming</div>
+            <div class="skill-level">
+              <div class="skill-bar" style="width: 80%"></div>
+            </div>
+          </div>
+          <div class="skill skill-card" data-skill="GenAI">
+            <div class="skill-icon">🤖</div>
+            <div class="skill-name">Gen AI</div>
+            <div class="skill-level">
+              <div class="skill-bar" style="width: 75%"></div>
+            </div>
+          </div>
+          <div class="skill skill-card" data-skill="ML">
+            <div class="skill-icon">🧠</div>
+            <div class="skill-name">Machine Learning</div>
+            <div class="skill-level">
+              <div class="skill-bar" style="width: 78%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <h3 class="section-title">Projects</h3>
+        <div class="filters">
+          <button data-filter="*" class="filter active">All</button>
+          <button data-filter="web" class="filter">Web</button>
+          <button data-filter="ui" class="filter">UI</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card featured" data-cats="web">
+          <div class="project-image">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View project">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M10 2L2 10L10 18M2 10H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View code">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M7.5 15L2.5 10L7.5 5M12.5 5L17.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-thumb project-thumb-1"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Web Application</div>
+            <h4 class="project-title">Inventory Management System</h4>
+            <p class="project-description">A comprehensive system designed to manage stock in large warehouses with real-time tracking, automated alerts, and advanced analytics.</p>
+            <div class="project-tech">
+              <span class="tech-tag">React</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">Express</span>
+            </div>
+            <button class="project-btn" data-title="Inventory Management System">
+              <span>View Details</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-cats="ui">
+          <div class="project-image">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View project">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M10 2L2 10L10 18M2 10H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View code">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M7.5 15L2.5 10L7.5 5M12.5 5L17.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-thumb project-thumb-2"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">AI/ML Application</div>
+            <h4 class="project-title">Domain-Specific Q/A Chatbot</h4>
+            <p class="project-description">An intelligent chatbot application that works exclusively for a specific domain, providing accurate and contextual responses using advanced NLP techniques.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">TensorFlow</span>
+              <span class="tech-tag">NLP</span>
+              <span class="tech-tag">FastAPI</span>
+            </div>
+            <button class="project-btn" data-title="Domain-Specific Q/A Chatbot">
+              <span>View Details</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-cats="web">
+          <div class="project-image">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View project">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M10 2L2 10L10 18M2 10H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View code">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M7.5 15L2.5 10L7.5 5M12.5 5L17.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-thumb project-thumb-3"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Web Design</div>
+            <h4 class="project-title">Portfolio Website</h4>
+            <p class="project-description">A modern, responsive portfolio website showcasing projects and skills with advanced animations, smooth transitions, and an elegant user interface.</p>
+            <div class="project-tech">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">GSAP</span>
+            </div>
+            <button class="project-btn" data-title="Portfolio Website">
+              <span>View Details</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </article>
+
+        <article class="project-card" data-cats="ui">
+          <div class="project-image">
+            <div class="project-overlay">
+              <div class="project-links">
+                <a href="#" class="project-link" aria-label="View project">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M10 2L2 10L10 18M2 10H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </a>
+                <a href="#" class="project-link" aria-label="View code">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M7.5 15L2.5 10L7.5 5M12.5 5L17.5 10L12.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-thumb project-thumb-4"></div>
+          </div>
+          <div class="project-content">
+            <div class="project-category">Machine Learning</div>
+            <h4 class="project-title">ML Disease Prediction System</h4>
+            <p class="project-description">A machine learning application that predicts diseases based on symptoms and medical history, using advanced algorithms for accurate diagnosis assistance.</p>
+            <div class="project-tech">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Scikit-learn</span>
+              <span class="tech-tag">Flask</span>
+              <span class="tech-tag">Pandas</span>
+            </div>
+            <button class="project-btn" data-title="ML Disease Prediction System">
+              <span>View Details</span>
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="certs" class="section container">
+      <h3 class="section-title">Certificates</h3>
+      <div class="cert-carousel" id="certCarousel">
+        <figure class="cert">Oracle Cloud Infrastructure 2025 Certified Foundations Associate</figure>
+        <figure class="cert">Prompt engineering — 2025</figure>
+        <figure class="cert">Machine learning I — 2025</figure>
+        <figure class="cert">Oracle cloud Infrastucture Certified GenAI — 2025</figure>
+        <figure class="cert">Oracle Data Platform 2025 Certified Foundations Associate</figure>
+        <figure class="cert">Java Programming Certified by Code Cheff — 2025</figure>
+        <figure class="cert">Python Programming Certified by LeetCode — 2023</figure>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact fade-in-up">
+          <h3 class="section-title">Let's Work Together</h3>
+          <p class="contact-description">I'm available for freelance and full-time roles. Let's discuss your next project.</p>
+          <div class="contact-info">
+            <a href="mailto:udaykiranvadlakonda98@gmail.com" class="contact-link">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="L22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span>udaykiranvadlakonda98@gmail.com</span>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+            <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Uday Sai Kiran — Crafted with advanced CSS</div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modalTitle" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-panel">
+      <button id="closeModal" class="modal-close" aria-label="Close modal">×</button>
+      <div class="modal-content">
+        <h3 id="modalTitle">Project</h3>
+        <div id="modalBody" class="modal-body">
+          <p>Project details go here.</p>
+        </div>
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary modal-link" target="_blank" rel="noopener noreferrer">View Project</a>
+          <button class="btn btn-secondary" onclick="document.getElementById('modal').setAttribute('aria-hidden', 'true')">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top" style="display: none;">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M18 15L12 9L6 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- Performance Monitor (Development Only) -->
+  <div id="perfMonitor" class="perf-monitor" style="display: none;"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
